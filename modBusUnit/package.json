@@ -20,7 +20,8 @@
     "@types/os-utils": "^0.0.4",
     "os-utils": "^0.0.14",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "serialport": "^13.0.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.66",
